@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: thriving-chitra-185357af18-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: thriving-chitra-185357af18
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
